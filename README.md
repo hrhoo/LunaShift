@@ -22,7 +22,7 @@ npm install
 npm run dev
 ```
 
-Open [LunaShift](http://localhost:3000/LunaShift/) in your browser.
+Open [LunaShift](https://hrhoo.github.io/LunaShift/) in your browser.
 
 To use the optional Luna assistant, set `OPENROUTER_API_KEY` in `.env.local` and restart the development server, or enter your key in Luna's API settings.
 
